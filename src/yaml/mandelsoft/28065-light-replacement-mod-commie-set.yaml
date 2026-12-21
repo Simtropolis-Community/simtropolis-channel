@@ -1,45 +1,13 @@
 group: mandelsoft
 name: light-replacement-mod-commie-set
-version: "1.0"
+version: "1.1"
 subfolder: 150-mods
 info:
   summary: Light Replacement Mod 5.0 - Commie Set
   description: |-
-    This mod adds Commie styled streetlights and optionally it can replace all in-game streetlights. 19 new streetlight types (66 models in total), included with a more uniform light spreading, making your cities look great from far too.
-
-    **Installation**
-
-    Installation is quite simple: just put the right files into your plugins folder. The following files are included:
-
-    • *LightCones\_DarkNite.dat*
-
-    • *LightCones\_MaxisNite.dat*
-
-    Contains the light cones. Select only **ONE** of these two files. Use the DarkNite light cones only when you have *SimFox’s DarkNite Mod* installed.
-
-    • *Models & Props.dat*
-
-    Contains all models and prop descriptors for this pack. Must be installed!
-
-    • *Ploppable Lights.dat*
-
-    Optional. Contains several sets of ploppable lights.
-
-    • *Override Set.dat*
-
-    Optional. Replaces all in-game streetlights with Commie styled streetlights. Also contains enhanced T21\-exemplar setups for more variety.
-
-    **Uninstallation**
-
-    To uninstall the pack, remove the files from this mod from your Plugins folder.
-
-    **Dependencies**
-
-    This mod has no dependencies.
-
-    Enjoy!
-
-    *Maarten/MandelSoft*
+    This mod adds 19 new ploppable Commie styled streetlight types (66 models in total), included with a more uniform light spreading, making your cities look great from far too.
+    It also replaces all in-game streetlights with Commie styled ones.
+    If you only want Commie styled ploppable lights, use `pkg=mandelsoft:light-replacement-mod-commie-ploppable-set` instead.
   author: MandelSoft
   website: https://community.simtropolis.com/files/file/28065-light-replacement-mod-commie-set/
   images:
@@ -47,13 +15,77 @@ info:
     - https://www.simtropolis.com/objects/screens/monthly_04_2013/a57ebc210b8182f7bef7a107bc83079f-screen01.jpg
     - https://www.simtropolis.com/objects/screens/monthly_04_2013/309390da6b955aadfb38150e4329549e-screen02.jpg
     - https://www.simtropolis.com/objects/screens/monthly_04_2013/d746560f9e5adf4801a11adaa343d2b1-screen03.jpg
+dependencies:
+  - mandelsoft:light-replacement-mod-commie-ploppable-set
+  - mandelsoft:light-replacement-mod-commie-override-set
+
+---
+group: mandelsoft
+name: light-replacement-mod-commie-override-set
+version: "1.1"
+subfolder: 150-mods
+info:
+  summary: Light Replacement Mod 5.0 - Commie Override Set
+  description: |-
+    This mod replaces all in-game streetlights with Commie styled streetlights.
+    If you only want Commie styled ploppable lights, use `pkg=mandelsoft:light-replacement-mod-commie-ploppable-set` instead.
+  author: MandelSoft
+  website: https://community.simtropolis.com/files/file/28065-light-replacement-mod-commie-set/
+  images:
+    - https://www.simtropolis.com/objects/screens/monthly_04_2013/adf49c674d93a282b3d31765c0637e91-promo.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_04_2013/a57ebc210b8182f7bef7a107bc83079f-screen01.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_04_2013/309390da6b955aadfb38150e4329549e-screen02.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_04_2013/d746560f9e5adf4801a11adaa343d2b1-screen03.jpg
+dependencies:
+  - mandelsoft:light-replacement-mod-commie-set-resources
 assets:
   - assetId: mandelsoft-light-replacement-mod-commie-set
     include:
       - "/Override Set.dat"
-      - "/Models & Props.dat"
+
+---
+group: mandelsoft
+name: light-replacement-mod-commie-ploppable-set
+version: "1.1"
+subfolder: 710-transit
+info:
+  summary: Light Replacement Mod 5.0 - Commie Ploppable Set
+  description: |-
+    This mod adds 19 new ploppable Commie styled streetlight types (66 models in total), included with a more uniform light spreading, making your cities look great from far too.
+  author: MandelSoft
+  website: https://community.simtropolis.com/files/file/28065-light-replacement-mod-commie-set/
+  images:
+    - https://www.simtropolis.com/objects/screens/monthly_04_2013/adf49c674d93a282b3d31765c0637e91-promo.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_04_2013/a57ebc210b8182f7bef7a107bc83079f-screen01.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_04_2013/309390da6b955aadfb38150e4329549e-screen02.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_04_2013/d746560f9e5adf4801a11adaa343d2b1-screen03.jpg
 dependencies:
-  - "mandelsoft:lrm-5-lightcones"
+  - mandelsoft:light-replacement-mod-commie-set-resources
+assets:
+  - assetId: mandelsoft-light-replacement-mod-commie-set
+    include:
+      - "/Ploppable Lights.dat"
+
+---
+group: mandelsoft
+name: light-replacement-mod-commie-set-resources
+version: "1.1"
+subfolder: 100-props-textures
+info:
+  summary: Models and props for `pkg=mandelsoft:light-replacement-mod-commie-set`
+  author: MandelSoft
+  website: https://community.simtropolis.com/files/file/28065-light-replacement-mod-commie-set/
+  images:
+    - https://www.simtropolis.com/objects/screens/monthly_04_2013/adf49c674d93a282b3d31765c0637e91-promo.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_04_2013/a57ebc210b8182f7bef7a107bc83079f-screen01.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_04_2013/309390da6b955aadfb38150e4329549e-screen02.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_04_2013/d746560f9e5adf4801a11adaa343d2b1-screen03.jpg
+dependencies:
+  - mandelsoft:lrm-5-lightcones
+assets:
+  - assetId: mandelsoft-light-replacement-mod-commie-set
+    include:
+      - "/Models & Props.dat"
 
 ---
 assetId: mandelsoft-light-replacement-mod-commie-set

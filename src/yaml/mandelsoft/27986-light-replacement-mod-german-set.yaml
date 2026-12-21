@@ -5,9 +5,9 @@ subfolder: 150-mods
 info:
   summary: Light Replacement Mod 5.0 - German Set
   description: |-
-    This mod adds 17 new ploppable German styled streelight types (62 models in total), included with a more uniform light spreading, making your cities look great from far too.
+    This mod adds 17 new ploppable German styled streetlight types (62 models in total), included with a more uniform light spreading, making your cities look great from far too.
     It also replaces all in-game streetlights with German styled ones.
-    If you only want German styled ploppable lights, use `pkg=mandelsoft:light-replacement-mod-german-ploppable-set`instead.
+    If you only want German styled ploppable lights, use `pkg=mandelsoft:light-replacement-mod-german-ploppable-set` instead.
 
   author: MandelSoft
   website: https://community.simtropolis.com/files/file/27986-light-replacement-mod-german-set/
@@ -54,7 +54,7 @@ subfolder: 710-transit
 info:
   summary: Light Replacement Mod 5.0 - German Ploppable Set
   description: |-
-    This mod adds 17 new ploppable German styled streelight types (62 models in total), included with a more uniform light spreading, making your cities look great from far too.
+    This mod adds 17 new ploppable German styled streetlight types (62 models in total), included with a more uniform light spreading, making your cities look great from far too.
   author: MandelSoft
   website: https://community.simtropolis.com/files/file/27986-light-replacement-mod-german-set/
   images:
