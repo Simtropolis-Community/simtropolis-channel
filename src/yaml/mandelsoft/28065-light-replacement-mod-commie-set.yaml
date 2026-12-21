@@ -1,6 +1,6 @@
 group: mandelsoft
 name: light-replacement-mod-commie-set
-version: "1.1"
+version: "1.0-1"
 subfolder: 150-mods
 info:
   summary: Light Replacement Mod 5.0 - Commie Set
@@ -22,7 +22,7 @@ dependencies:
 ---
 group: mandelsoft
 name: light-replacement-mod-commie-override-set
-version: "1.1"
+version: "1.0"
 subfolder: 150-mods
 info:
   summary: Light Replacement Mod 5.0 - Commie Override Set
@@ -46,7 +46,7 @@ assets:
 ---
 group: mandelsoft
 name: light-replacement-mod-commie-ploppable-set
-version: "1.1"
+version: "1.0"
 subfolder: 700-transit
 info:
   summary: Light Replacement Mod 5.0 - Commie Ploppable Set
@@ -69,7 +69,7 @@ assets:
 ---
 group: mandelsoft
 name: light-replacement-mod-commie-set-resources
-version: "1.1"
+version: "1.0"
 subfolder: 100-props-textures
 info:
   summary: Models and props for `pkg=mandelsoft:light-replacement-mod-commie-set`

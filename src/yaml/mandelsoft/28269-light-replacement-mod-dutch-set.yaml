@@ -1,6 +1,6 @@
 group: mandelsoft
 name: light-replacement-mod-dutch-set
-version: "1.1"
+version: "1.0-1"
 subfolder: 150-mods
 info:
   summary: Light Replacement Mod 5.0 - Dutch Set
@@ -21,7 +21,7 @@ dependencies:
 ---
 group: mandelsoft
 name: light-replacement-mod-dutch-override-set
-version: "1.1"
+version: "1.0"
 subfolder: 150-mods
 info:
   summary: Light Replacement Mod 5.0 - Dutch Override Set
@@ -44,7 +44,7 @@ assets:
 ---
 group: mandelsoft
 name: light-replacement-mod-dutch-ploppable-set
-version: "1.1"
+version: "1.0"
 subfolder: 700-transit
 info:
   summary: Light Replacement Mod 5.0 - Dutch Ploppable Set
@@ -66,7 +66,7 @@ assets:
 ---
 group: mandelsoft
 name: light-replacement-mod-dutch-set-resources
-version: "1.1"
+version: "1.0"
 subfolder: 100-props-textures
 info:
   summary: Models and props for `pkg=mandelsoft:light-replacement-mod-dutch-set`
