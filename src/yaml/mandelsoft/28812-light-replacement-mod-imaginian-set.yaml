@@ -67,7 +67,7 @@ dependencies:
 assets:
   - assetId: mandelsoft-light-replacement-mod-imaginian-set
     include:
-      - "/Ploppable Lights.dat"
+      - "/Plopable Lights.dat"
 
 ---
 group: mandelsoft
