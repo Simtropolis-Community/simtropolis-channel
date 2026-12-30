@@ -44,3 +44,10 @@ version: "0.10.2"
 lastModified: "2026-12-30T15:02:17Z"
 nonPersistentUrl: "https://community.simtropolis.com/files/file/37423-sc4renderservices-dll/?do=download"
 url: "https://github.com/caspervg/sc4-render-services/releases/download/v0.10.2/sc4-render-services-0.10.2-win32-release.zip"
+checksum:
+  sha256: 0ad31d901cd39cd27cce47656147c4ed28437b4e38bdecb60530ab217a99f903
+attestation:
+  sourceDigest: 0c3215a54c4d85d4f1deb512e7e19a11eb10f044
+  signerWorkflow: caspervg/sc4-dll-actions/.github/workflows/attested-build.yaml
+  signerDigest: 4adcb33b68b3163e57be969f34684adc40251cf9
+  attestationHttpUrl: https://github.com/caspervg/sc4-render-services/attestations/88958440
