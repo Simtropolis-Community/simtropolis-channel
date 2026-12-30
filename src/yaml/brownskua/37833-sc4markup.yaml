@@ -1,0 +1,40 @@
+assetId: "brownskua-sc4markup"
+version: "0.5.1"
+lastModified: "2026-12-30T12:30:29Z"
+nonPersistentUrl: "https://community.simtropolis.com/files/file/37833-sc4markup/?do=download"
+url: "https://github.com/brownskua/sc4markup/releases/download/v0.5.1/SC4Markup-0.5.1.zip"
+
+---
+group: "brownskua"
+name: "sc4markup"
+version: "0.5.1"
+subfolder: "150-mods"
+dependencies:
+  - "config:sc4-edition-windows-digital"
+
+assets:
+- assetId: "brownskua-sc4markup"
+  withChecksum:
+  - include: "/SC4Markup.dll"
+    sha256: 5C6C3656B89BCD1C57377691C1D1D037D8EADB4B8A8E41579838B93DF9A1389D
+
+info:
+  summary: "Mark up problems in your city and send them to the mod's maker"
+  conflicts: "Only compatible with game version 1.1.641, the Windows digital edition."
+  warning: "If you installed SC4Markup by hand, remove that copy of `SC4Markup.dll` from your Plugins folder first."
+  description: |-
+    SC4Markup is a markup tool for SimCity 4. Click the round button in the game, or press Insert. The game pauses and a board opens over a picture of the game's window. Mark the spot, type a line, and save it.
+
+    "Send markup" then makes a small zip, or copies the notes as text, for you to send to the mod's maker. The tool has no network code and sends nothing by itself.
+
+    Settings are optional. To change the key or hide the button, make a text file called `SC4Markup.ini` beside the DLL. The STEX page explains the settings, and how makers of mods can add their own mod to the list.
+
+    This mod had AI-assisted code tidying and checking.
+  author: "brownskua"
+  websites:
+    - https://community.simtropolis.com/files/file/37833-sc4markup/
+    - https://github.com/brownskua/sc4markup
+  images:
+    - https://www.simtropolis.com/objects/screens/monthly_2026_12/SC4Markup-thumbnail-square.jpg.3994ebd73ad65e00071cec8377947ad1.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2026_12/6b34f95e3c009_4everything.jpg.05d92eb73bc2f00dfe0eab64b85fa975.jpg
+    - https://www.simtropolis.com/objects/screens/monthly_2026_12/6b34f95d4fb1e_5theboardcloseup.jpg.8d8dc6fa6a786a7241abdc57b9d5b810.jpg

@@ -74,6 +74,9 @@ authors:
       - kosc
       - king's
       - rem
+  - name: brownskua
+    id: 37205
+    github: brownskua
   - name: ILL Tonkso
     id: 41579
     prefixes:
